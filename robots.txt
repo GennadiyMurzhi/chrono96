@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://gennadiymurzhi.github.io/chrono96/sitemap.xml
+Sitemap: https://chrono96.com/sitemap.xml
